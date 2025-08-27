@@ -1,0 +1,10 @@
+Welcome to the Vendors wiki!
+
+Palo Alto Learning : https://www.paloaltonetworks.com/services/education
+
+Cisco Learning: https://auth.netacad.com/auth/realms/skillsforall/login-actions/authenticate?client_id=b2e-marketplace&tab_id=u3HbbvG5wIw&client_data=eyJydSI6Imh0dHBzOi8vd3d3Lm5ldGFjYWQuY29tL2VzL3Byb2ZpbGUiLCJydCI6ImNvZGUiLCJybSI6ImZyYWdtZW50Iiwic3QiOiIzNjQ0ZTgzYy01NDM5LTQ4ZTktYTg1Yi04ZmQ1MzM0OTUzYjMifQ&execution=544c98b5-6b03-41d5-b104-b625ecff8ce5&kc_locale=en
+
+Fortinet Training: https://training.fortinet.com/
+
+
+This Wiki will host all things related to Vendors in the Networking and Security Space! Over time, the Wiki will grown in size as I continue on my journey as a networking and security professional.
