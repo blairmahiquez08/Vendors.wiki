@@ -14,5 +14,7 @@ F5 BigIP:
 
 Juniper:
 
+References:
+- https://gt-legend.github.io/tooling_and_skills/tcp_ip_and_tcpdump.html
 
 This Wiki will host all things related to Vendors in the Networking and Security Space! Over time, the Wiki will grown in size as I continue on my journey as a networking and security professional.
